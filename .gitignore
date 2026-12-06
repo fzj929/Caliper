@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+/output/
+/output-a4/
+/image.jpg
